@@ -1,5 +1,5 @@
 # General
-The project implemented **the data of Vietnam administrative units** in to **FastAPI** project.
+The project implemented the data of **Administrative units in Vietnam** in to **FastAPI** project.
 
 The data objects were implemented on native object instances in python. That is useful to many business, and no limited in the backend application.
 
