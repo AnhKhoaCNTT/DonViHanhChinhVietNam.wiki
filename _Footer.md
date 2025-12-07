@@ -1,3 +1,3 @@
-Dự án mã nguồn mở cung cấp dữ liệu **Đơn vị hành chính Việt Nam**.
+The open source project serve the data of **Administrative units in Vietnam**.
 
-Xây dựng cho cộng đồng với ❤️ từ **VNIT** bắt đầu từ năm 2025.
+Build for community with ❤️ from **VNIT** since 2025.
