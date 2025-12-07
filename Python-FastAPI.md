@@ -47,7 +47,7 @@ or
 pip install -r requirements.txt
 ```
 > [!NOTE]
-> You can find file `requirement.txt` in the folder `python/fastapi`.
+> You can find file `requirements.txt` in the folder named `python/fastapi`.
 # Example
 ## Clone the sample source
 You can get all of the projects using git clone:
