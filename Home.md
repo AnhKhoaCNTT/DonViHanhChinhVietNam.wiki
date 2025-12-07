@@ -1,5 +1,3 @@
-# Home
-
 ## Toàn thư về dự án Đơn vị hành chính Việt Nam
 Xin chào mừng bạn đến với trang chính toàn thư về dự án mã nguồn mở cung cấp dữ liệu **Đơn vị hành chính Việt Nam**!
 
