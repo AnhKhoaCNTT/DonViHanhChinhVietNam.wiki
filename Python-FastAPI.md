@@ -11,23 +11,23 @@ python/fastapi
 .
 ├── app
 │   ├── __init__.py
-│   ├── main.py <── The main app running file
+│   ├── main.py  <──────────── The main app running file
 │   ├── datafiles
 │   │   ├──  __init__.py
-│   │   ├── models.py <── Includes Province and Commune data model
-│   │   ├── provinces.py
+│   │   ├── models.py  <────── This is data model file include two class Province and Commune
+│   │   ├── provinces.py  <─── Implementation of province/city data list
 │   │   └── communes
 │   │       ├── __init__.py
-│   │       ├── 12370.py <── Data of the communes/wards in Hanoi City
-│   │       ├── 12371.py <── Data of the communes/wards in Caobang Province
-│   │       ├── 12abc.py* <── The abc stands for 372 to 401, all digits mean province_id
-│   │       ├── 12402.py <── Data of the communes/wards in Cantho City
-│   │       └── 12403.py <── Data of the communes/wards in Camau Province
+│   │       ├── 12370.py  <─── Data of the commune/ward list in Hanoi City
+│   │       ├── 12371.py  <─── Data of the commune/ward list in Caobang Province
+│   │       ├── 12abc.py* <─── The abc stands for 372 to 401, all digits mean province_id
+│   │       ├── 12402.py  <─── Data of the commune/ward list in Cantho City
+│   │       └── 12403.py  <─── Data of the commune/ward list in Camau Province
 │   ├── routers
 │   │   ├── __init__.py
-│   │   ├── provinces.py
-│   │   └── communes.py
-│   └── requirements.txt
+│   │   ├── provinces.py  <─── The router to get province/city data list
+│   │   └── communes.py   <─── The router to get commune/ward data list
+│   └── requirements.txt  <─── The requirement dependency list
 ```
 
 # Requirements
