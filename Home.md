@@ -10,6 +10,6 @@ Dữ liệu đơn vị hành chính được sử dụng trong dự án chính t
 
 Bên cạnh việc xây dựng mã nguồn thư viện ứng dụng, chúng tôi còn thực hiện biên soạn tài liệu kỹ thuật, tài liệu hướng dẫn sử dụng cho dự án, cụ thể:
 
-1. Tài liệu kỹ thuật chung của dự án bằng **tiếng Việt** [_(xem tại đây)_](../README.md).
-2. Tài liệu kỹ thuật chung của dự án bằng tiếng Anh _(xem thêm)_: _The documentation in **English** [_(view here)_](../README.EN.md)_.
+1. Tài liệu kỹ thuật chung của dự án bằng **tiếng Việt** [_(xem tại đây)_](../../blob/main/README.md).
+2. Tài liệu kỹ thuật chung của dự án bằng tiếng Anh _(xem thêm)_: _The documentation in **English** [_(view here)_](../../blob/main/README.EN.md)_.
 3. Tài liệu toàn thư mở của dự án _(tài liệu này)_.
